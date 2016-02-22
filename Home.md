@@ -10,9 +10,9 @@ Module BSPLINE is in this way defined.
 BSPLINE has 3 classes, Bspline, Tspline and Gspline.
 ## 2.2 Class Bspline
 Bobject = BSPLINE::Bspline.new(*plist*, *j*, [*clist*, [*dlist*]])
-- *plist*
-   List of the data points.
-   [[*x~1~*,*y~1~*],...,[*x~i~*,*y~i~*],...,[*x~n~*,*y~n~*]]
+- *plist*   
+   List of the data points.   
+   [[*x~1~*,*y~1~*],...,[*x~i~*,*y~i~*],...,[*x~n~*,*y~n~*]]   
    Note)*x~1~*<,...,<*x~i~*<,...,<*x~n~* must be ascending order.
 - *j*
    Degree of the polynomial.
