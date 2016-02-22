@@ -12,16 +12,16 @@ BSPLINE has 3 classes, Bspline, Tspline and Gspline.
 Bobject = BSPLINE::Bspline.new(*plist*, *j*, [*clist*, [*dlist*]])
 - *plist*   
    List of the data points.   
-   [[*x~1~*,*y~1~*],...,[*x~i~*,*y~i~*],...,[*x~n~*,*y~n~*]]   
-   Note)*x~1~*<,...,<*x~i~*<,...,<*x~n~* must be ascending order.
-- *j*
-   Degree of the polynomial.
-- *clist* (optional)
-   Boundary condition by the data points in the Bspline of the odd number degree( *j* = 2m-1 ).
-   [[*xc~1~*,*yc~1~*],...,[*xc~j-1~*,*yc~j-1~*]]
-- *dlist* (optional)
-   Boundary condition by the Differential calculus.
-   [*d~1~*,...*d~j-1~*]
+   [[*x1*,*y1*],...,[*xi*,*yi*],...,[*xn*,*yn*]]   
+   Note)*x1*<,...,<*xi*<,...,<*xn* must be ascending order.
+- *j*   
+   Degree of the polynomial.   
+- *clist* (optional)   
+   Boundary condition by the data points in the Bspline of the odd number degree( *j* = 2m-1 ).   
+   [[*xc1*,*yc1*],...,[*xcj-1*,*ycj-1*]]
+- *dlist* (optional)   
+   Boundary condition by the Differential calculus.   
+   [*d1*,...*dj-1*]
    
 I make a Bspline for data points [-2,4],[-1,1],[0,0],[1,1],[2,4].The degree of the Bspline assumes it 2, as follows.
 >Bobject = BSPLINE::Bspline.new([[-2,4],[-1,1],[0,0],[1,1],[2,4]], 2)
