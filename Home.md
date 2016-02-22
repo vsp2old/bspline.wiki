@@ -47,13 +47,13 @@ For example, I make a Bspline, for data points [0,0],[0.8,0.95],[1.6,0.6],[2.4,-
    
 ## 2.3 Class Gspline
 Gobject = BSPLINE::Gspline.new(*plist*, *j*, *g*)
-- *plist*
-   List of the data points.
-   [[*x~1~*,*y~1~*],...,[*x~i~*,*y~i~*],...,[*x~n~*,*y~n~*]]
-   Note)*x~1~*<,...,<*x~i~*<,...,<*x~n~* must be ascending order.
-- *j*
-   Degree of the polynomial.
-- *g*
+- *plist*   
+List of the data points.   
+[ [*x1*,*y1*],...,[*xi*,*yi*],...,[*xn*,*yn*] ]   
+Note)*x1*<,...,<*xi*<,...,<*xn* must be ascending order.   
+- *j*   
+Degree of the polynomial.
+- *g*   
    Smoothing coefficient.
    
 Gspline makes a smoothing Bspline.Smooth degrees increase so that a value of *g* is big.
