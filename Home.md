@@ -63,21 +63,21 @@ Operator [ ] calculates interpolation for each argument.
    Bobject[1.5] => 2.25
    Bobject[0, 1.5, 2] => [0.0, 2.25, 4.0]
 ## 3.2 value method
-Method value calculates a differential calculus interpolation value.
-   Bobject.value(1.5, 1) => 3.0	(First order differential)
-   Bobject.value(1.5, 2) => 2.0 (Second order differential)
+Method value calculates a differential calculus interpolation value.   
+Bobject.value(1.5, 1) => 3.0	(First order differential)   
+Bobject.value(1.5, 2) => 2.0 (Second order differential)   
 ## 3.3 sekibun method
-Method sekibun calculates a integration value.
-   Bobject.sekibun(1.0) => 3.0
+Method sekibun calculates a integration value.   
+Bobject.sekibun(1.0) => 3.0
 ## 3.4 plot method
 Bobject.plot(*xlist*, *d* [, *b*]) { |x,y| ... }
-- *xlist*
-   List of the data points.
-   [*x~1~*,...,*x~i~*,...*x~n~*]
-- *d*
-   The number of divisions of the each section [*x~i~*,*x~i+1~*].
-- *b* (optional)
-   Differential order.
+- *xlist*   
+List of the data points.   
+[*x1*,...,*xi*,...*xn*]
+- *d*   
+The number of divisions of the each section [*x~i~*,*x~i+1~*].
+- *b* (optional)   
+Differential order.
    
 The return value is the total number of the data points. It is listed the data points in *xlist*.
 
