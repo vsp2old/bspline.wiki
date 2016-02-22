@@ -75,7 +75,7 @@ Bobject.plot(*xlist*, *d* [, *b*]) { |x,y| ... }
 List of the data points.   
 [*x1*,...,*xi*,...*xn*]
 - *d*   
-The number of divisions of the each section [*x~i~*,*x~i+1~*].
+The number of divisions of the each section [*xi*,*xi+1*].
 - *b* (optional)   
 Differential order.
    
@@ -221,5 +221,5 @@ gsp.each do |p|
 	printf("% .15f % .15f % .15f\n", x, p[1], gsp[x])
 end
 ```
-**Author**
+**Author**   
 Shinji Hayashi (vsp2old) mailto:yatcho@hotmail.co.jp
