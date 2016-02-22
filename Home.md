@@ -41,7 +41,7 @@ Note)*x1*<,...,<*xi*<,...,<*xn* must be ascending order.
 - *j*   
    Degree of the polynomial.   
    
-Tspline makes Bspline in a period. I do xn-x1 with a period, and y1 = yn is necessary.
+Tspline makes Bspline in a period. I do _xn_ - _x1_ with a period, and _y1_ = _yn_ is necessary.
 For example, I make a Bspline, for data points [0,0],[0.8,0.95],[1.6,0.6],[2.4,-0.6],[3.2,-0.95],[4,0].
 >Tobject = BSPLINE::Tspline.new([ [0,0],[0.8,0.95],[1.6,0.6],[2.4,-0.6],[3.2,-0.95],[4,0] ], 5)
    
@@ -59,9 +59,9 @@ Degree of the polynomial.
 Gspline makes a smoothing Bspline.Smooth degrees increase so that a value of *g* is big.
 # 3. Instance Method
 ## 3.1 operator [ ]
-Operator [ ] calculates interpolation for each argument.
-   Bobject[1.5] => 2.25
-   Bobject[0, 1.5, 2] => [0.0, 2.25, 4.0]
+Operator [ ] calculates interpolation for each argument.   
+Bobject[1.5] => 2.25   
+Bobject[0, 1.5, 2] => [0.0, 2.25, 4.0]
 ## 3.2 value method
 Method value calculates a differential calculus interpolation value.   
 Bobject.value(1.5, 1) => 3.0	(First order differential)   
