@@ -3,7 +3,7 @@ Bspline is a polynomial expression function defined segmentally.It is applied to
 The characteristic has the interpolation of the function by plot method,and the function object by operator [ ].
 # 2. Make the Bspline object
 ## 2.1 Module BSPLINE
-   require 'bspline'
+   `require 'bspline'`
 
 Module BSPLINE is in this way defined.
 
