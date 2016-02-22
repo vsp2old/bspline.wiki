@@ -18,28 +18,28 @@ Bobject = BSPLINE::Bspline.new(*plist*, *j*, [*clist*, [*dlist*]])
    Degree of the polynomial.   
 - *clist* (optional)   
    Boundary condition by the data points in the Bspline of the odd number degree( *j* = 2m-1 ).   
-   [[_xc1_,_yc1_],...,[_xcj-1_,_ycj-1_]]
+   [ [_xc1_,_yc1_],...,[_xcj-1_,_ycj-1_] ]
 - *dlist* (optional)   
    Boundary condition by the Differential calculus.   
    [*d1*,...*dj-1*]
    
 I make a Bspline for data points [-2,4],[-1,1],[0,0],[1,1],[2,4].The degree of the Bspline assumes it 2, as follows.
->Bobject = BSPLINE::Bspline.new([[-2,4],[-1,1],[0,0],[1,1],[2,4]], 2)
+>Bobject = BSPLINE::Bspline.new([ [-2,4],[-1,1],[0,0],[1,1],[2,4] ], 2)
    
 I assume a degree 3 here and add data points [-1.5,2.25],[1.5,2.25], as follows.
->Bobject = BSPLINE::Bspline.new([[-2,4],[-1,1],[0,0],[1,1],[2,4]], 3, [[-1.5,2.25],[1.5,2.25]])
+>Bobject = BSPLINE::Bspline.new([ [-2,4],[-1,1],[0,0],[1,1],[2,4] ], 3, [ [-1.5,2.25],[1.5,2.25] ])
    
 This time, I make data to add a differential calculus.
->Bobject = BSPLINE::Bspline.new([[-2,4],[-1,1],[0,0],[1,1],[2,4]], 3, [[-2,-4],[2,4]], [1,1])
+>Bobject = BSPLINE::Bspline.new([ [-2,4],[-1,1],[0,0],[1,1],[2,4]], 3, [[-2,-4],[2,4] ], [1,1])
 
 ## 2.2 Class Tspline
 Tobject = BSPLINE::Tspline.new(*plist*, *j*)
-- *plist*
-   List of the data points.
-   [[*x~1~*,*y~1~*],...,[*x~i~*,*y~i~*],...,[*x~n~*,*y~n~*]]
-   Note)*x~1~*<,...,<*x~i~*<,...,<*x~n~* must be ascending order.
-- *j*
-   Degree of the polynomial.
+- *plist*   
+List of the data points.   
+[ [*x~1~*,*y~1~*],...,[*x~i~*,*y~i~*],...,[*x~n~*,*y~n~*] ]   
+Note)*x~1~*<,...,<*x~i~*<,...,<*x~n~* must be ascending order.
+- *j*   
+   Degree of the polynomial.   
    
 Tspline makes Bspline in a period. I do xn-x1 with a period, and y1 = yn is necessary.
 For example, I make a Bspline, for data points [0,0],[0.8,0.95],[1.6,0.6],[2.4,-0.6],[3.2,-0.95],[4,0].
