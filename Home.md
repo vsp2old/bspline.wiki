@@ -13,7 +13,7 @@ Bobject = BSPLINE::Bspline.new(*plist*, *j*, [*clist*, [*dlist*]])
 - *plist*   
    List of the data points.   
    [ [_x1_,_y1_],...,[_xi_,_yi_],...,[_xn_,_yn_] ]   
-   Note)_x1_<,...,<_xi_<,...,<_xn_ must be ascending order.
+   Note) _x1_<,...,<_xi_<,...,<_xn_ must be ascending order.
 - *j*   
    Degree of the polynomial.   
 - *clist* (optional)   
