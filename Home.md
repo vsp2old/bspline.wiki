@@ -9,7 +9,8 @@ Module BSPLINE is in this way defined.
 
 BSPLINE has 3 classes, Bspline, Tspline and Gspline.
 ## 2.2 Class Bspline
-Bobject = BSPLINE::Bspline.new(*plist*, *j*, [*clist*, [*dlist*]])
+Bobject = BSPLINE::Bspline.new(*plist*, *j*, [*clist*, [*dlist*]])   
+
 - *plist*   
    List of the data points.   
    [ [_x1_,_y1_],...,[_xi_,_yi_],...,[_xn_,_yn_] ]   
@@ -22,7 +23,7 @@ Bobject = BSPLINE::Bspline.new(*plist*, *j*, [*clist*, [*dlist*]])
 - *dlist* (optional)   
    Boundary condition by the Differential calculus.   
    [*d1*,...*dj-1*]
-   
+
 I make a Bspline for data points [-2,4],[-1,1],[0,0],[1,1],[2,4].The degree of the Bspline assumes it 2, as follows.
 >Bobject = BSPLINE::Bspline.new([ [-2,4],[-1,1],[0,0],[1,1],[2,4] ], 2)
    
@@ -33,20 +34,22 @@ This time, I make data to add a differential calculus.
 >Bobject = BSPLINE::Bspline.new([ [-2,4],[-1,1],[0,0],[1,1],[2,4] ], 3, [ [-2,-4],[2,4] ], [1,1])
 
 ## 2.2 Class Tspline
-Tobject = BSPLINE::Tspline.new(*plist*, *j*)
+Tobject = BSPLINE::Tspline.new(*plist*, *j*)   
+
 - *plist*   
 List of the data points.   
 [ [*x1*,*y1*],...,[*xi*,*yi*],...,[*xn*,*yn*] ]   
 Note)*x1*<,...,<*xi*<,...,<*xn* must be ascending order.
 - *j*   
    Degree of the polynomial.   
-   
+
 Tspline makes Bspline in a period. I do _xn_ - _x1_ with a period, and _y1_ = _yn_ is necessary.
 For example, I make a Bspline, for data points [0,0],[0.8,0.95],[1.6,0.6],[2.4,-0.6],[3.2,-0.95],[4,0].
 >Tobject = BSPLINE::Tspline.new([ [0,0],[0.8,0.95],[1.6,0.6],[2.4,-0.6],[3.2,-0.95],[4,0] ], 5)
    
 ## 2.3 Class Gspline
-Gobject = BSPLINE::Gspline.new(*plist*, *j*, *g*)
+Gobject = BSPLINE::Gspline.new(*plist*, *j*, *g*)   
+
 - *plist*   
 List of the data points.   
 [ [*x1*,*y1*],...,[*xi*,*yi*],...,[*xn*,*yn*] ]   
@@ -55,7 +58,7 @@ Note)*x1*<,...,<*xi*<,...,<*xn* must be ascending order.
 Degree of the polynomial.
 - *g*   
    Smoothing coefficient.
-   
+
 Gspline makes a smoothing Bspline.Smooth degrees increase so that a value of *g* is big.
 # 3. Instance Method
 ## 3.1 operator [ ]
@@ -70,7 +73,8 @@ Bobject.value(1.5, 2) => 2.0 (Second order differential)
 Method sekibun calculates a integration value.   
 Bobject.sekibun(1.0) => 3.0
 ## 3.4 plot method
-Bobject.plot(*xlist*, *d* [, *b*]) { |x,y| ... }
+Bobject.plot(*xlist*, *d* [, *b*]) { |x,y| ... }   
+
 - *xlist*   
 List of the data points.   
 [*x1*,...,*xi*,...*xn*]
@@ -78,7 +82,7 @@ List of the data points.
 The number of divisions of the each section [*xi*,*xi+1*].
 - *b* (optional)   
 Differential order.
-   
+
 The return value is the total number of the data points. It is listed the data points in *xlist*.
 
 **Example 1.**
