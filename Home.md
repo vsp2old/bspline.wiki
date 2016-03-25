@@ -85,7 +85,7 @@ Differential order.
 
 The return value is the total number of the data points. It is listed the data points in *xlist*.
 
-**Example 1.**
+**Example 1.1**
 ```
 require 'bspline'
 include BSPLINE
@@ -116,7 +116,7 @@ s = Bp.plot(vv, Dp, Jbn) do |a,b|
 end
 puts s
 ```
-**Example 2.**
+**Example 1.2**
 ```
 require 'bspline'
 include BSPLINE
@@ -144,7 +144,7 @@ s = Bp.plot(vv, Dp, Jbn) do |a, b|
 end
 puts s
 ```
-**Example 3.**
+**Example 1.3**
 ```
 require 'bspline'
 include BSPLINE
@@ -175,7 +175,7 @@ s = dp.plot(vv, Dp, Jbn) do |a,b|
 end
 puts s
 ```
-**Example 4.**
+**Example 1.4**
 ```
 require 'bspline'
 include BSPLINE
@@ -204,7 +204,7 @@ s = Tp.plot(vv, 10, Jbn) do |u, v|
 end
 puts s
 ```
-**Example 5.**
+**Example 1.5**
 ```
 require 'bspline'
 include BSPLINE
